@@ -1,7 +1,5 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
-import { category } from "../assets/assets";
-import { country } from "../assets/assets";
 import News from "../components/News";
 
 const TrendingNews = () => {

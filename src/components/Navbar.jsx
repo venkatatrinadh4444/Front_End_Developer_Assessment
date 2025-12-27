@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
-import cross_icon from "../assets/cross_icon.png";
 
 const Navbar = () => {
   const [isShow, setIsShow] = useState(false);
