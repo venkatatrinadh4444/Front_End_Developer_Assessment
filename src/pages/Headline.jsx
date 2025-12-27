@@ -69,7 +69,7 @@ const decrementFuntion=()=> {
     <div>
       <h1 className="text-2xl font-medium text-center my-2">Top Headlines</h1>
 
-      <div className="flex justify-center gap-4">
+      <div className="flex flex-col sm:flex-row justify-center gap-4 px-4">
         <select className="border border-slate-300 rounded-md px-3 py-1 shadow-lg outline-none" onChange={categoryChangeHandler}>
           <option defaultChecked value="business">Filter by category</option>
           {category.map((eachItem) => {
